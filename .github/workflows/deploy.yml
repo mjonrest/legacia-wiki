@@ -69,5 +69,6 @@ jobs:
             put poster.jpg;
             put logo.png;
             put emblem.png;
+            put xmas_tree.jpg;
             bye"
           echo "Uploaded index.html to $FTP_DIR"
